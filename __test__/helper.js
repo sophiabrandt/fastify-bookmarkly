@@ -6,7 +6,6 @@
 const Fastify = require("fastify");
 const fp = require("fastify-plugin");
 const App = require("../src/app");
-const clean = require("mongo-clean");
 const configNPM = require("config");
 const { MongoClient } = require("mongodb");
 const { beforeEach, teardown } = require("tap");
@@ -24,7 +23,11 @@ beforeEach(async function () {
       w: 1,
     });
   }
-  await clean(client.db(database));
+  const db = client.db(database);
+  const collections = await db.listCollections().toArray();
+  for (const { name } of collections) {
+    await db.collection(name).deleteMany({});
+  }
 });
 
 teardown(async function () {
@@ -32,6 +35,7 @@ teardown(async function () {
     await client.close();
     client = null;
   }
+  await require("../src/data-access").close();
 });
 
 // Fill in this config with all the configurations
