@@ -18,25 +18,24 @@
   "author": "",
   "license": "MIT",
   "dependencies": {
-    "@fastify/autoload": "^6.3.1",
-    "@fastify/mongodb": "^10.0.0",
-    "@fastify/swagger": "^9.7.0",
-    "@fastify/swagger-ui": "^5.2.5",
+    "@fastify/autoload": "^6.6.0",
+    "@fastify/mongodb": "^10.0.2",
+    "@fastify/swagger": "^9.9.5",
+    "@fastify/swagger-ui": "^5.2.6",
     "@paralleldrive/cuid2": "^3.3.0",
     "babel-plugin-inline-dotenv": "^1.7.0",
-    "config": "^4.2.0",
-    "fastify": "^5.12.6",
+    "config": "^4.4.2",
+    "fastify": "^5.12.8",
     "fastify-cli": "^7.4.1",
     "fastify-plugin": "^5.1.0",
-    "mongodb": "^7.1.0"
+    "mongodb": "^7.10.0"
   },
   "devDependencies": {
-    "@babel/cli": "^7.28.6",
-    "@babel/core": "^7.29.6",
-    "@babel/node": "^7.29.0",
-    "@babel/preset-env": "^7.29.0",
-    "dotenv": "^17.2.4",
-    "mongo-clean": "^2.0.0",
-    "tap": "^21.5.1"
+    "@babel/cli": "^7.29.17",
+    "@babel/core": "^7.29.17",
+    "@babel/node": "^7.29.17",
+    "@babel/preset-env": "^7.29.17",
+    "dotenv": "^17.4.2",
+    "tap": "^21.8.1"
   }
 }
