@@ -30,7 +30,14 @@ async function makeDb() {
 
 const bookmarksDb = makeBookmarksDb({ makeDb, database });
 
+async function close() {
+  if (client) {
+    await client.close();
+  }
+}
+
 module.exports = {
   bookmarksDb,
   makeDb,
+  close,
 };

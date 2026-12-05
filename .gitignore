@@ -15,6 +15,9 @@ lib-cov
 # Coverage directory used by tools like istanbul
 coverage
 
+# tap test runner output
+.tap/
+
 # nyc test coverage
 .nyc_output
 
